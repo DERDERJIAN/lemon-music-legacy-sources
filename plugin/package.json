@@ -1,0 +1,10 @@
+{
+  "name": "community.legacy-sources",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "peerDependencies": {
+    "needle": "^3.5.0"
+  }
+}

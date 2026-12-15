@@ -1,0 +1,20 @@
+{
+  "id": "community.legacy-sources",
+  "name": "经典音源与下载",
+  "version": "1.1.0",
+  "description": "五平台搜索、试听、音源管理与下载。改进酷狗分享歌单分页、歌手匹配和时长识别。沿用已激活的音源，首次使用请在设置 → 音源管理中导入可信脚本。",
+  "origin": "community",
+  "engines": { "lemonPlugin": 1 },
+  "main": "index.js",
+  "permissions": ["net"],
+  "contributes": {
+    "capabilities": [
+      "onlineSearch",
+      "discover",
+      "playUrlResolve",
+      "onlineDownload",
+      "sourceManage",
+      "onlineSubsonic"
+    ]
+  }
+}
