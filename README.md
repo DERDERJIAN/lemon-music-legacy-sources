@@ -1,4 +1,4 @@
-# 柠檬音乐 · 经典音源与下载
+# 柠檬音乐 · 音源与下载
 
 **[下载 v1.1.0 安装包](https://github.com/DERDERJIAN/lemon-music-legacy-sources/raw/refs/heads/main/community.legacy-sources-1.1.0.zip)** · [SHA-256 校验文件](./community.legacy-sources-1.1.0.zip.sha256) · [插件源码](./plugin/)
 
